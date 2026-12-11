@@ -7,4 +7,3 @@ backend/database.sqlite-shm
 backend/database.sqlite-wal
 .env
 dist
-*.lnk
